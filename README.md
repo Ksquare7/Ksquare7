@@ -23,22 +23,26 @@ I'm a research-oriented generalist with years of experience in the public and pr
 - **Researcher**, Doing Good Institute (UK) Red Teaming Contest (2022)
 
 ## 📄 Selected Research
-1. The Role of AI in Combating Political Deep Fakes in African Democracies
-2. Mapping the Landscape of Digital Sentience Research
-3. Aletheia: A Project Proposal
-4. Cell-Cultured and Plant-Based Alternatives? – *Open Philanthropy Cause Exploration Contest 2022 (Utmost Good Faith award for originality)*
-5. Report on Resilient Food Production Scale-Up in the V20 – four African countries (aquaculture, seaweed) – *Open Philanthropy Cause Exploration Contest 2022 (Utmost Good Faith award for originality)*
-6. The Mercantile Turn
-7. Venture Capital Influence Tracker (Sequoia Capital, Kleiner Perkins, Founders Fund, a16z)
-8. Beyond Human-Centered AI: Animal Welfare and Governance in the Global South
-9. Institutional Coordination for AI Governance: Designing Faster Democratic Response Mechanisms
+1. [The Role of AI in Combating Political Deep Fakes in African Democracies](https://www.researchgate.net/publication/382637129_THE_ROLE_OF_AI_IN_COMBATING_POLITICAL_DEEP_FAKES_IN_AFRICAN_DEMOCRACIES) – *ResearchGate*
+2. [Mapping the Landscape of Digital Sentience Research](https://forum.effectivealtruism.org/posts/kayJ8bQXck3gA5E5H/mapping-the-landscape-of-digital-sentience-research) – *EA Forum*
+3. [Aletheia: A Project Proposal](https://forum.effectivealtruism.org/posts/gExGLuG4pENyNDrA2/aletheia-a-project-proposal) – *EA Forum*
+4. [Cell-Cultured and Plant-Based Alternatives?](https://forum.effectivealtruism.org/posts/jaufy77ygmSmNhhd2/cause-exploration-prizes-cell-cultured-and-plant-based) – *EA Forum*  
+   🏅 *Utmost Good Faith award for originality, Open Philanthropy Cause Exploration Contest 2022*
+5. [Report on Resilient Food Production Scale-Up in the V20: Four African Countries (Aquaculture and Seaweed)](https://drive.google.com/open?id=1fN3soDuaASzkcdlEXU3_buGxcu_g36uzZ8tjblQqNLk) – *Google Drive*  
+   🏅 *Utmost Good Faith award for originality, Open Philanthropy Cause Exploration Contest 2022*
+6. [The Mercantile Turn](https://share.google/9CH75uFqXLUNN5kjh) – *Read online*
+7. [Venture Capital Influence Tracker](https://forum.effectivealtruism.org/posts/feYdMLXtAKabq3WRJ/venture-capital-influence-tracker) – *EA Forum*  
+   Covers Sequoia Capital, Kleiner Perkins, Founders Fund and Andreessen Horowitz
+8. [Beyond Human-Centered AI: Animal Welfare and Governance in the Global South](https://forum.effectivealtruism.org/posts/BDMuEnZXJMTgvynRu/beyond-human-centered-ai-animal-welfare-and-governance-in-3) – *EA Forum*
+9. [Institutional Coordination for AI Governance: Designing Faster Democratic Response Mechanisms](https://forum.effectivealtruism.org/posts/dNHAWsfFGgF8gN2Kn/institutional-coordination-for-ai-governance-designing) – *EA Forum*
+10. [Beyond Precision Livestock Farming: Animal Welfare](https://www.sentientfutures.ai/incubator/gallery/beyond-precision-livestock-farming/) – *Sentient Futures Incubator*
 
 ## ✍️ Selected Articles
-- When the Machines Remembered Us
-- Sam Altman and the Crossroads of AI Power: Can We Trust the Future We're Building?
-- AI and Supply Chain Dynamics: Reshaping Global Trade
-- Against Everyday Discounting, For Bounded Practicality: Rethinking Moral and Policy Discounting in Longtermist Decision-Making
-- Climate Change and Days Ahead
+- [When the Machines Remembered Us](https://forum.effectivealtruism.org/posts/x3JFpxrc35f4ZW4d5/when-the-machines-remembered-us) – *EA Forum*
+- [Sam Altman and the Crossroads of AI Power: Can We Trust the Future We're Building?](https://forum.effectivealtruism.org/posts/pwG9rbmwnywgJKx3z/sam-altman-and-the-crossroads-of-ai-power-can-we-trust-the) – *EA Forum*
+- [AI and Supply Chain Dynamics: Reshaping Global Trade](https://m.facebook.com/story.php?story_fbid=pfbid025xv7nE6UB12bNroj87nHAGhV7fQqKpW1SaddgUXUTA569ez6dWvL7UUrL7o8C4mMl&id=61574613706987&mibextid=UyTHkb) – *Facebook*
+- [Against Everyday Discounting, For Bounded Practicality: Rethinking Moral and Policy Discounting in Longtermist Decision-Making](https://forum.effectivealtruism.org/posts/FLWHsfo3dhQB73879/against-everyday-discounting-for-bounded-practicality) – *EA Forum*
+- [Climate Change and Days Ahead](https://forum.effectivealtruism.org/posts/vatw9gyQweKvYiFnv/climate-change-and-days-ahead) – *EA Forum*
 
 ## 🤝 Effective Altruism Activities
 **Facilitator**
